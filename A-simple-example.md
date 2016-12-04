@@ -2,4 +2,4 @@ As an example, let's take a typical workshift by dividing a day into three eight
 
 
 
-18 employees concur to fill the scheme. Let's suppose that employees cannot work longer than 5 consecutive days. Whenever an employee performs five consecutive working days, she must rest 2 days. The workshift scheme appears as follows.
+18 employees concur to fill the scheme. Let's suppose that employees cannot work longer than 5 consecutive days. Whenever an employee performs five consecutive working days, she must rest 2 days. A workshift scheme appears like this.
