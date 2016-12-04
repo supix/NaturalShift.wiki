@@ -7,13 +7,13 @@ As an example, let's take a typical workshift by dividing a day into three eight
 The above configuration is represented by the code below.
 
 ```C#
-            var problem = ProblemBuilder.Configure()
-                .WithDays(30)
-                .WithSlots(14)
-                .WithItems(18)
-                .WithMaxConsecutiveWorkingDaysEqualTo(5)
-                .RestAfterMaxWorkingDaysReached(2)
-                .Build();
+var problem = ProblemBuilder.Configure()
+  .WithDays(30)
+  .WithSlots(14)
+  .WithItems(18)
+  .WithMaxConsecutiveWorkingDaysEqualTo(5)
+  .RestAfterMaxWorkingDaysReached(2)
+  .Build();
 ```
 The computation searches for an optimal workshift scheme which respects the above constraints.
 
