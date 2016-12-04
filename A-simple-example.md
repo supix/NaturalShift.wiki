@@ -4,7 +4,7 @@ As an example, let's take a typical workshift by dividing a day into three eight
 
 18 employees concur to fill the scheme. Let's suppose that employees cannot work longer than 5 consecutive days. Whenever an employee performs five consecutive working days, she must rest 2 days.
 
-The above usa case can be fluently configured as follows.
+The above problem can be fluently configured as follows.
 
 ```C#
 var problem = ProblemBuilder.Configure()
