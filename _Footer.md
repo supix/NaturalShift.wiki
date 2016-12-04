@@ -1,1 +1,1 @@
-NaturalShift is a .NET library released under the terms of the AGPL-3.0 license. esposito.marce@gmail.com
+NaturalShift is a .NET library released under the terms of AGPL-3.0 license. esposito.marce@gmail.com
