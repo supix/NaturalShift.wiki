@@ -42,7 +42,7 @@ The printed solution appears similar to this.
 
 ```
 Fitness: 0,990794956684113
-Evaluated solutions: 931300
+Evaluated solutions: 93130
   1,  6,  1,  9,  7,  2,  6,  8, 10,  3,  2, 10,  9, 11,  5,  5, 13,  9,  4,  5,  3, 11, 13,  7,  0,  0, 12,  6,  4,  8
   5,  0, 10,  1,  2,  6,  8,  1,  9, 13,  6,  7,  3,  4, 13, 11,  2, 11,  0, 13,  9,  3,  9, 10,  4, 12,  8,  8,  7, 12
   4,  3, 11,  7,  1, 13,  7,  5,  8,  4, 12,  5,  1,  3,  0,  9, 10,  5, 10, 10,  6,  8,  6,  0, 13,  9,  2,  7,  9,  2
@@ -59,6 +59,8 @@ Evaluated solutions: 931300
  12,  5,  7,  4, 10, 11,  0, 12,  2,  9, 13,  3,  5, 10,  8,  7,  9,  2, 11,  0, 13, 10,  5,  4,  1,  3,  6, 13,  1,  0
 ```
 
-Each row (row) in the printed solution refers to an employee. Each column (col) refers to a day. The value in the intersection (row, col) is a number representing the shift performed by the row-th employee in the col-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. In this example, the first employee performs the 1-st shift on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name, we have the following workshift matrix.
+Each row (r) in the printed solution refers to an employee. Each column (c) refers to a day. The value in the intersection (r, c) is a number representing the shift performed by the r-th employee in the c-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. In this example, the first employee performs the 1-st shift on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name, we have the following workshift matrix.
 
-It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully set: there are no empty shifts. Such solutions are better evaluated than other computed solutions having polarizations on shifts.
+
+It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully filled: there are no empty shifts. Such a solution is better evaluated than other computed solutions having some sort of polarization on shifts.
+
