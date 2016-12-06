@@ -60,3 +60,5 @@ Evaluated solutions: 931300
 ```
 
 Each row (row) in the printed solution refers to an employee. Each column (col) refers to a day. The value in the intersection (row, col) is a number representing the shift performed by the row-th employee in the col-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. In this example, the first employee performs the 1-st shift on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name, we have the following workshift matrix.
+
+It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully set: there are no empty shifts. Such solutions are better evaluated than other computed solutions having polarizations on shifts.
