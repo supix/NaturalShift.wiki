@@ -64,3 +64,4 @@ Each row (r) in the printed solution refers to an employee. Each column (c) refe
 
 It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully filled: there are no empty shifts. Such a solution is better evaluated than other computed solutions having some sort of polarization on shifts.
 
+Finally, we can note that shifts are represented just through their index. The algoritm remains agnostic with respect to the eight-hour schedule. Therefore, shifts might be whatever slot to be filled.
