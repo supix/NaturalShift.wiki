@@ -1,20 +1,20 @@
-As an example, let's take a typical workshift by dividing a day into three eight-hour shifts, to cover the 24 hours. Each day, there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts: there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
+This page describes a minimal example.
+
+Let's take a typical workshift by dividing a day into three eight-hour shifts, to cover the 24 hours. Each day, there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts: there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
 
 
 
-18 employees concur to fill the scheme. Let's suppose that employees cannot work longer than 5 consecutive days. Whenever an employee performs five consecutive working days, she must rest 2 days.
-
-The above problem can be fluently configured as follows.
+In this example 14 employees concur to fill the scheme, exactly as many employees as the shifts. In this simple example, employees have not rest. This problem can be fluently configured as follows.
 
 ```C#
 var problem = ProblemBuilder.Configure()
   .WithDays(30)
   .WithSlots(14)
-  .WithItems(18)
-  .WithMaxConsecutiveWorkingDaysEqualTo(5)
-  .RestAfterMaxWorkingDaysReached(2)
+  .WithItems(14)
   .Build();
 ```
+As you can see, shifts are called _slots_ and employees are calld _items_.
+
 Once the problem is configured, a solving environment has to be set up. The solving environment mainly configures the genetic algoritm properties and the computation duration. The following configuration is quite general and can be used almost always. You have not to know anything about genetic algoritms to use this library.
 
 ```C#
@@ -26,7 +26,7 @@ var solvingEnvironment = SolvingEnvironmentBuilder.Configure()
   .Build();
 ```
 
-This code configures a computation lasting 1 minute. The best solution found within this time is returned. By default, multi threading is used, since genetic algoritms are highly parallelizable thus best exploiting your computation resources.
+This code configures a computation lasting 1 minute. The best solution found within this time is returned. By default, multi threading is used, since genetic algoritms are highly parallelizable, thus best exploiting your computation resources.
 
 Finally, the following line of code starts computation.
 
@@ -65,4 +65,4 @@ Evaluated solutions: 8600
  13,  -,  7,  8,  5, 11,  -,  2,  3,  3,  4,  4,  -,  -,  9,  8,  9, 10,  -, 13,  -,  2, 10,  -,  0, 11,  -,  7, 13,  -
 ```
 
-Each line in the printed solution is an employee. Each column is a day. The value in the line-column cross is a number representing the shift performed by the employee in the day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. In this example, the first employee performs the 12-th shift on the first day, which is actually one of the four nights. Translating numbers in the shift name, we have the following workshift matrix.
+Each row (row) in the printed solution refers to an employee. Each column (col) refers to a day. The value in the intersection (row, col) is a number representing the shift performed by the row-th employee in the col-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. In this example, the first employee performs the 12-th shift on the first day, which corresponds to one of the four nights. Translating numbers in the shift name, we have the following workshift matrix.
