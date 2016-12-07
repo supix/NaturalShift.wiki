@@ -36,3 +36,6 @@ Evaluated solutions: 90700
   4, 10,  0,  1,  -, 13,  6,  8,  9,  2,  -,  -, 13, 13, 12,  9,  3,  -,  -,  7,  3,  6, 11,  0,  -,  -,  1,  7, 10,  1
   -,  0,  3,  -,  8,  4,  4,  3, 10,  -,  -, 10,  0, 12, 11, 13,  -,  -,  5,  1,  7, 11,  6,  -,  -,  9,  7,  9,  6,  2
 ```
+In this solution, not all slots are covered each day, because of lack of enough employees. Anyway, slots are fairly distributed among employees, as well.
+
+All following examples will retain the policy on rest days introduced in this page.
