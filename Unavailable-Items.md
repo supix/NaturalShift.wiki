@@ -84,7 +84,7 @@ You can mix item unavailabilities configuration rules in many different ways. Fo
 ```C#
 var problem = ProblemBuilder.Configure()
   ...
-  **.Making.Items().From(5).To(7).UnavailableForSlots().From(0).To(4).InDays().From(10).To(15)**
+  .Making.Items().From(5).To(7).UnavailableForSlots().From(0).To(4).InDays().From(10).To(15)
   .Build();
 ```
 
@@ -122,3 +122,4 @@ Evaluated solutions: 267000
   5,  7,  6,  -, 10,  1,  3, 13,  -, 13,  0,  5,  9,  4,  -,  -, 10, 12,  1,  2, 13,  -,  -, 11,  8,  4,  9, 10,  -,  -
   -,  1,  4,  9,  -, 10,  5,  5,  8,  3,  -,  -,  7, 11,  8, 13,  7,  -,  -,  4,  2,  6,  0,  1,  -,  -, 11,  9,  6, 12
 ```
+While the first employee only covers slots from 0 to 9, the second employee only does slots from 10 to 13 (or otherwise she rests) in days from 5-th to 9-th.
