@@ -13,7 +13,7 @@ var problem = ProblemBuilder.Configure()
   .WithItems(18)
   .WithMaxConsecutiveWorkingDaysEqualTo(5)
   .RestAfterMaxWorkingDaysReached(2)
-  **.Making.Item(0).UnavailableForAllSlots().InDays().From(0).To(4)**
+  `**`.Making.Item(0).UnavailableForAllSlots().InDays().From(0).To(4)`**`
   .Build();
 ```
 A solution is the following.
