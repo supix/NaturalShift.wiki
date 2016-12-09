@@ -1,5 +1,3 @@
-# Employee unavailabilities
-
 While computing a workshift scheme, you have to take into account employee unavailabilities. An employee cannot work at all when she is unavailable.
 
 ## Employee unavailable in a day range
