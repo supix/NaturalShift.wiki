@@ -13,7 +13,7 @@ var problem = ProblemBuilder.Configure()
   .WithItems(18)
   .WithMaxConsecutiveWorkingDaysEqualTo(5)
   .RestAfterMaxWorkingDaysReached(2)
-  `**`.Making.Item(0).UnavailableForAllSlots().InDays().From(0).To(4)`**`
+  .Making.Item(0).UnavailableForAllSlots().InDays().From(0).To(4) //this sets an unavailable item
   .Build();
 ```
 A solution is the following.
@@ -21,7 +21,7 @@ A solution is the following.
 ```
 Fitness: 0,945599973201752
 Evaluated solutions: 110800
-  **-,  -,  -,  -,  -,**  4, 12,  6,  8,  5,  -,  -,  3, 11,  4,  0, 10,  -,  -,  3,  2,  0, 13,  8,  -,  -,  1,  9,  7,  6
+  -,  -,  -,  -,  -, 4, 12,  6,  8,  5,  -,  -,  3, 11,  4,  0, 10,  -,  -,  3,  2,  0, 13,  8,  -,  -,  1,  9,  7,  6
   -,  3,  9,  8,  4,  -,  1, 11, 12,  9,  0,  -,  -,  8, 13, 10,  1, 10,  -,  -,  5, 12,  6,  5,  3,  -,  -,  2, 10,  4
  13,  4,  4,  -,  0, 13,  9, 13, 10,  -,  -,  3,  6, 10,  0,  5,  -,  -,  8, 11,  9,  7,  2,  -,  -,  3, 11,  1,  8,  1
   5, 13,  -,  0,  7,  1, 10,  4,  -,  -,  4, 12,  1,  3,  2,  -,  -,  0, 11,  8,  8,  9,  -,  -,  6,  5,  9,  3,  1,  -
@@ -53,14 +53,14 @@ var problem = ProblemBuilder.Configure()
   .WithItems(18)
   .WithMaxConsecutiveWorkingDaysEqualTo(5)
   .RestAfterMaxWorkingDaysReached(2)
-  **.Making.Item(0).UnavailableForSlots().From(10).To(13).Always()**
+  .Making.Item(0).UnavailableForSlots().From(10).To(13).Always() //this sets an unavailable item
   .Build();
 ```
 The corresponding solution is the following.
 ```
 Fitness: 0,952732622623444
 Evaluated solutions: 109900
-  **7,  3,  4,  1,  3,  -,  -,  4,  0,  7,  2,  5,  -,  -,  3,  5,  2,  4,  5,  -,  -,  9,  2,  6,  7,  8,  -,  -,  1,  9**
+  7,  3,  4,  1,  3,  -,  -,  4,  0,  7,  2,  5,  -,  -,  3,  5,  2,  4,  5,  -,  -,  9,  2,  6,  7,  8,  -,  -,  1,  9
   0, 10,  -,  0, 10, 11,  8,  2,  -,  -,  0,  2,  0,  8, 12,  -,  -,  7,  2,  6, 11,  3,  -,  -,  6,  9,  4,  5, 11,  -
   3,  7, 13,  7,  4,  -,  -,  1, 11, 12, 12,  3,  -,  -,  5,  9,  6, 11, 11,  -,  -,  5,  8,  5,  1,  0,  -,  -,  6, 12
   5,  1,  8,  -,  8,  3,  9,  0, 10,  -,  -,  6, 10, 13,  4,  7,  -,  -,  1,  0, 13,  4, 11,  -,  -,  6,  0,  4,  2,  3
@@ -97,16 +97,16 @@ Item unavailabilities configuration rules can be composed through method chainin
 ```C#
 var problem = ProblemBuilder.Configure()
   ...
-  **.Making.Item(0).UnavailableForSlots().From(10).To(13).Always()**
-  **.Making.Item(1).UnavailableForSlots().From(0).To(9).InDays().From(5).To(9)**
+  .Making.Item(0).UnavailableForSlots().From(10).To(13).Always()
+  .Making.Item(1).UnavailableForSlots().From(0).To(9).InDays().From(5).To(9)
   .Build();
 ```
 The given solution is the following.
 ```
 Fitness: 0,953346490859985
 Evaluated solutions: 267000
-  **-,  0,  -,  7,  4,  9,  8,  2,  -,  -,  9,  2,  8,  6,  1,  -,  -,  4,  0,  8,  0,  9,  -,  -,  5,  3,  7,  5,  1,  -**
-  0,  5,  9,  1, 11,  **-,  -, 10, 12,  -,**  7,  6,  2,  3,  5,  -,  -,  8, 12, 13,  9,  4,  -,  -,  4,  6,  2,  3,  7,  -
+  -,  0,  -,  7,  4,  9,  8,  2,  -,  -,  9,  2,  8,  6,  1,  -,  -,  4,  0,  8,  0,  9,  -,  -,  5,  3,  7,  5,  1,  -
+  0,  5,  9,  1, 11,  -,  -, 10, 12,  -,  7,  6,  2,  3,  5,  -,  -,  8, 12, 13,  9,  4,  -,  -,  4,  6,  2,  3,  7,  -
   4,  2,  5, 11,  -,  8,  7, 12,  3,  5,  -,  -,  3,  1,  9,  6, 12,  -,  -,  1,  3,  2,  9,  6,  -,  -, 10,  0, 10,  8
  13,  -,  7,  8,  6, 12, 11,  -,  -,  1,  8,  4,  0, 13,  -,  -,  2,  2,  8,  5,  8,  -,  -, 12, 10,  0,  3,  4,  -,  -
   2, 11,  -,  0,  3,  5,  2,  9,  -,  -,  4, 12, 12, 10,  3,  -,  -,  7, 13,  7,  5, 12,  -,  -,  6, 10,  6, 11,  0,  -
