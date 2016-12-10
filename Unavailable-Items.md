@@ -42,7 +42,7 @@ As you can see, in the first five days the first employee does not work: her shi
 
 ## Employee unavailable for a shift range
 
-Somethimes an employee cannot do a certain shift, e.g. the night shift. Considering that the night shifts are those numbered from slot 10 to slot 13, the problem can be configured as follows.
+Somethimes an employee cannot do only certain shifts, e.g. a shift she is unable for or the overnight shift. Considering that the overnight shifts are those numbered from slot 10 to slot 13, the problem can be configured as follows.
 
 ```C#
 var problem = ProblemBuilder.Configure()
@@ -51,7 +51,7 @@ var problem = ProblemBuilder.Configure()
   .WithItems(18)
   .WithMaxConsecutiveWorkingDaysEqualTo(5)
   .RestAfterMaxWorkingDaysReached(2)
-  .Making.Item(0).UnavailableForSlots().From(10).To(13).Always() //this sets an unavailable item
+  .Making.Item(0).UnavailableForSlots().From(10).To(13).Always() //this sets an unavailable item for all days
   .Build();
 ```
 The corresponding solution is the following.
