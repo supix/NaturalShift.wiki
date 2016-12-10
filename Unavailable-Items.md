@@ -11,7 +11,9 @@ var problem = ProblemBuilder.Configure()
   .WithItems(18)
   .WithMaxConsecutiveWorkingDaysEqualTo(5)
   .RestAfterMaxWorkingDaysReached(2)
-  .Making.Item(0).UnavailableForAllSlots().InDays().From(0).To(4) //this sets an unavailable item
+  .Making.Item(0)
+    .UnavailableForAllSlots()
+    .InDays().From(0).To(4)
   .Build();
 ```
 A solution is the following.
@@ -51,7 +53,9 @@ var problem = ProblemBuilder.Configure()
   .WithItems(18)
   .WithMaxConsecutiveWorkingDaysEqualTo(5)
   .RestAfterMaxWorkingDaysReached(2)
-  .Making.Item(0).UnavailableForSlots().From(10).To(13).Always() //this sets an unavailable item for all days
+  .Making.Item(0)
+    .UnavailableForSlots().From(10).To(13)
+    .Always()
   .Build();
 ```
 The corresponding solution is the following.
@@ -95,8 +99,12 @@ Item unavailabilities configuration rules can be composed through method chainin
 ```C#
 var problem = ProblemBuilder.Configure()
   ...
-  .Making.Item(0).UnavailableForSlots().From(10).To(13).Always()
-  .Making.Item(1).UnavailableForSlots().From(0).To(9).InDays().From(5).To(9)
+  .Making.Item(0)
+    .UnavailableForSlots().From(10).To(13)
+    .Always()
+  .Making.Item(1)
+    .UnavailableForSlots().From(0).To(9)
+    .InDays().From(5).To(9)
   .Build();
 ```
 The given solution is the following.
