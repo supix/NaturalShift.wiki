@@ -38,7 +38,7 @@ Evaluated solutions: 110800
   3,  9,  0,  7, 10,  -,  -,  0, 11,  1,  7,  4,  -,  -, 11,  4,  9,  5,  5,  -,  -,  4,  1, 12, 12,  6,  -,  -, 13, 10
   1,  5,  3,  3,  -,  6, 11, 12,  5,  0,  -,  -,  7,  0,  1,  2, 12,  -,  -,  2, 12, 10, 11,  6,  -,  -,  4,  8,  9,  0
 ```
-As you can see, int the first five days the first employee does not work: her shifts are empty.
+As you can see, in the first five days the first employee does not work: her shifts are empty.
 
 ## Employee unavailable for a shift range
 
