@@ -88,7 +88,9 @@ You can mix item unavailabilities configuration rules in many different ways. Fo
 ```C#
 var problem = ProblemBuilder.Configure()
   ...
-  .Making.Items().From(5).To(7).UnavailableForSlots().From(0).To(4).InDays().From(10).To(15)
+  .Making.Items().From(5).To(7)
+    .UnavailableForSlots().From(0).To(4)
+    .InDays().From(10).To(15)
   .Build();
 ```
 
