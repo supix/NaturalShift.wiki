@@ -69,4 +69,4 @@ It's worth noting that the scheme is quite fair: each employee has a balanced sh
 
 Finally, we can note that shifts are represented just through their indexes. The algorithm remains agnostic with respect to the eight-hour schedule. In other words, shifts might be whatever slot to be filled independently of the 24 hours coverage and the schedule of every single shift.
 
-As said before, this solution is unrealistic. Employees never rest. Furthermore, after having covered an overnight shift, an employee keeps on working the day after, instead of resting. In the next examples we will add complexity to solve these issues.
+As said before, this solution is unrealistic: employees never rest. Furthermore, after having covered an overnight shift, an employee keeps on working the day after, instead of resting. In the next examples we will add complexity to solve these issues.
