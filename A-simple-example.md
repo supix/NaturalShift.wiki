@@ -2,7 +2,7 @@ This page describes a typical workshift where a day is divided into three eight-
 
 HERE THE SCHEME
 
-In this first example 14 employees concur to fill the scheme, exactly as many employees as the shifts. Employees have not rest. This is quite unrealistic, but we will add complexity later on.
+In this first example 14 employees concur to fill the scheme: exactly as many employees as the shifts. Employees have not rest. This is quite unrealistic, but we will add complexity later on.
 
 The described problem can be fluently configured as follows.
 
@@ -13,7 +13,7 @@ var problem = ProblemBuilder.Configure()
   .WithItems(14)
   .Build();
 ```
-As you can see, each on of the shifts is called _slot_ and employees are called _items_.
+As you can see, each of the shifts is called _slot_ and employees are called _items_.
 
 Once the problem is configured, a solving environment has to be set up. The solving environment mainly configures the genetic algorithm properties and the computation duration. The following configuration is quite general and can be used almost always. You have not to know anything about genetic algorithms to use this library.
 
