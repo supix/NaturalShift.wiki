@@ -1,8 +1,10 @@
-This page describes the simplest possible case. Let's take a typical workshift by dividing a day into three eight-hour shifts, to cover the 24 hours. Each day, there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts: there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
+This page describes a typical workshift where a day is divided into three eight-hour shifts, to cover the 24 hours: morning shift from 7am to 3pm, afternoon shift from 3pm to 11pm, and overnight shift from 11pm to 7am. Let's suppose that each day there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts. Thus, there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
 
+<HERE THE SCHEME>
 
+In this first example 14 employees concur to fill the scheme, exactly as many employees as the shifts. Employees have not rest. This is quite unrealistic, but we will add complexity later on.
 
-In this example 14 employees concur to fill the scheme, exactly as many employees as the shifts. In this simple example, employees have not rest. This problem can be fluently configured as follows.
+The described problem can be fluently configured as follows.
 
 ```C#
 var problem = ProblemBuilder.Configure()
@@ -11,20 +13,20 @@ var problem = ProblemBuilder.Configure()
   .WithItems(14)
   .Build();
 ```
-As you can see, shifts are called _slots_ and employees are calld _items_.
+As you can see, each on of the shifts is called _slot_ and employees are called _items_.
 
-Once the problem is configured, a solving environment has to be set up. The solving environment mainly configures the genetic algoritm properties and the computation duration. The following configuration is quite general and can be used almost always. You have not to know anything about genetic algoritms to use this library.
+Once the problem is configured, a solving environment has to be set up. The solving environment mainly configures the genetic algorithm properties and the computation duration. The following configuration is quite general and can be used almost always. You have not to know anything about genetic algorithms to use this library.
 
 ```C#
 var solvingEnvironment = SolvingEnvironmentBuilder.Configure()
   .ForProblem(problem)
   .WithPopulationSize(100)
   .RenewingPopulationAfterSameFitnessEpochs(10)
-  .StoppingComputationAfter(1).Minutes
+  .StoppingComputationAfter(60).Seconds
   .Build();
 ```
 
-This code configures a computation lasting 1 minute. The best solution found within this time is returned. By default, multi threading is used, since genetic algoritms are highly parallelizable, thus best exploiting your computation resources.
+This code configures a computation lasting 60 seconds. The best solution found within this time is returned. By default, multi threading is used, since genetic algorithms are highly parallelizable, thus best exploiting available computation resources.
 
 Finally, the following line of code starts computation.
 
@@ -32,7 +34,7 @@ Finally, the following line of code starts computation.
 var solution = solvingEnvironment.Solve();
 ```
 
-The returned solution can be printed on console with `Console.WriteLine()` system call.
+The returned solution can be printed on console with
 
 ```C#
 Console.WriteLine(solution);
@@ -59,9 +61,12 @@ Evaluated solutions: 93400
  12,  5,  7,  4, 10, 11,  0, 12,  2,  9, 13,  3,  5, 10,  8,  7,  9,  2, 11,  0, 13, 10,  5,  4,  1,  3,  6, 13,  1,  0
 ```
 
-Each row (r) in the printed solution refers to an employee. Each column (c) refers to a day. The value in the intersection (r, c) is a number representing the shift performed by the r-th employee in the c-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. In this example, the first employee performs the 1-st shift on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name, we have the following workshift matrix.
+Each row (say r) in the printed solution refers to an employee. Each column (say c) refers to a day. The value in the intersection (r, c) is a number representing the shift performed by the r-th employee in the c-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. For example, the first employee performs the shift with index 1 on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name (which is done outside of the library), we have the following workshift matrix.
 
+<HERE THE MATRIX>
 
 It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully filled: there are no empty shifts. Such a solution is better evaluated than other computed solutions having some sort of polarization on shifts.
 
-Finally, we can note that shifts are represented just through their index. The algoritm remains agnostic with respect to the eight-hour schedule. Therefore, shifts might be whatever slot to be filled.
+Finally, we can note that shifts are represented just through their indexes. The algorithm remains agnostic with respect to the eight-hour schedule. In other words, shifts might be whatever slot to be filled independently of the 24 hours coverage and the schedule of every single shift.
+
+As said before, this solution is unrealistic. Employees never rest. Furthermore, after having covered an overnight shift, an employee keeps on working the day after, instead of resting. In the next examples we will add complexity to solve these issues.
