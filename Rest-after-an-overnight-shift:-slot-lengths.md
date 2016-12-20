@@ -40,4 +40,4 @@ Every overnight shift is followed by an empty slot: the employee rests (and poss
 
 The slot length feature can be used in all the cases where a shift spans across more than 1 day.
 
-The problem with this solution is that employees work everyday, seamlessly. The [next example](Employees-must-rest) will solve this problem.
+The problem with this solution is that employees work everyday, seamlessly. The [next example](Employees-must-rest%3A-MaxConsecutiveWorkingDays) will solve this problem.
