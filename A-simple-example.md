@@ -2,7 +2,7 @@ This page describes a typical workshift where a day is divided into three 8-hour
 
 HERE THE SCHEME
 
-In this first example 14 employees concur to fill the scheme: exactly as many employees as the shifts. Employees have not rest. This is quite unrealistic, but we will add complexity later on.
+In this first example 14 employees concur to fill the scheme: exactly as many employees as the shifts. Employees never rest. This is quite unrealistic, but we will add complexity later on.
 
 The described problem can be fluently configured as follows.
 
