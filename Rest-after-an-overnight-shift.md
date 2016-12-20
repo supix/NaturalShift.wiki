@@ -1,1 +1,1 @@
-To be done.
+In the real world, employees don't work every day, as the (simple example)[A-simple-example] would suggest. In order to configure a more realistic example, an employee must not cover any shift just after having covered an overnight shift. 
