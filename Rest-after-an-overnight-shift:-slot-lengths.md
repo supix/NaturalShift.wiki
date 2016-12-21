@@ -11,7 +11,7 @@ var problem = ProblemBuilder.Configure()
   .Build();
 ```
 
-Running such problem gives a similar solution.
+Running such problem gives a solution such as the following.
 
 ```
 Fitness: 0,986483931541443
