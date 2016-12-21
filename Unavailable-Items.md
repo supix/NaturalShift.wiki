@@ -175,4 +175,4 @@ Evaluated solutions: 109100
 ```
 As you can see, in days from 3 to 6 (columns from the 4-th to the 7-th) the first five employees do not cover the overnight shift (indexes from 10 to 13).
 But there is more.
-Such employees do not cover the overnight slot even in day with index 2 (i.e. the day just before the unavailability). Infact otherwise such a night would trespass the day of unavailability. In other words, item unavailability rules take into account slot lenghts to avoid interferences with prior long shifts.
+Such employees do not cover the overnight slot even in day with index 2 (i.e. the day just before the unavailability). Infact otherwise such a night would overrun the day of unavailability. In other words, item unavailability rules take into account slot lenghts to avoid interferences with prior long shifts.
