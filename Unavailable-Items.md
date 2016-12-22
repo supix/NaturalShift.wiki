@@ -45,7 +45,7 @@ As you can see, in the first five days the first employee does not work: her shi
 
 ## Employee unavailable for a shift range
 
-Somethimes an employee cannot do only certain shifts, e.g. a shift she is unable for or the overnight shift. Considering that the overnight shifts are those whose index ranges from 10 to 13, the problem can be configured as follows.
+Sometimes an employee cannot do only certain shifts, e.g. a shift she is unable for or the overnight shift. Considering that the overnight shifts are those whose index ranges from 10 to 13, the problem can be configured as follows.
 
 ```C#
 var problem = ProblemBuilder.Configure()
