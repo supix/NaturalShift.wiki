@@ -38,7 +38,7 @@ The fifth day (index equal to 4) is completely empty.
 ## Modulating demand for a shift
 In some cases, demand for shift coverage changes during the week. For example, you might want 5 afternoons everyday but on Saturday and on Sunday. In these 2 days of week, it's enough to have only 3 afternoons to be covered. Let's assume that the 30 days start with a Monday. Thus, the Saturdays and the Sundays on the timeline have the following indexes: 5, 6, 12, 13, 19, 20, 26, 27. In these days we have to close 2 afternoon slots, e.g. 8 and 9. As always, indexes are 0-based.
 
-The problem is configured as follows.
+Closing rules can be chained together. Then, the problem is configured as follows.
 
 ```C#
 var problem = ProblemBuilder.Configure()
