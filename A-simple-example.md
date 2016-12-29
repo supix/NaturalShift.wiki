@@ -1,4 +1,4 @@
-This page describes a typical workshift where a day is divided into three 8-hour shifts, to cover the 24 hours: morning shift from 7am to 3pm, afternoon shift from 3pm to 11pm, and overnight shift from 11pm to 7am. Let's suppose that each day there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts. Thus, there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
+This page describes a typical 24x7 workshift where a day is divided into three 8-hour shifts, to cover the 24 hours: morning shift from 7am to 3pm, afternoon shift from 3pm to 11pm, and overnight shift from 11pm to 7am. Let's suppose that each day there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts. Thus, there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
 
 HERE THE SCHEME
 
