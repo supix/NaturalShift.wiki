@@ -4,20 +4,20 @@
 
 [Employees must rest: MaxConsecutiveWorkingDays](Employees-must-rest%3A-MaxConsecutiveWorkingDays)
 
-[Slot closures](Slot-closures)
+[Less items needed for certain days: slot closures](Slot-closures)
 
-[Unavailable items](Unavailable-items)
+[Items can be on vacation: unavailable items](Unavailable-items)
 
-[Items aptitudes](Items-aptitudes)
+[Items do better or worse certain slots: items aptitudes](Items-aptitudes)
 
-[Preceeding slot magnetism](Preceeding-slot-magnetism)
+[Shift Y is better after shift X: consecutive slots aptitude](Consecutive-slots-aptitude)
 
-[Cross item aptitudes](Cross-item-aptitudes)
+[People love and ate each other: cross item aptitudes](Cross-item-aptitudes)
 
-[Slot values](Slot-values)
+[Not all shifts are equally important: slot values](Slot-values)
 
-[Slot weights](Slot-weights)
+[Not all shifts are equally heavy: slot weights](Slot-weights)
 
-[Compatible slots](Compatible-slots)
+[How to cover shift X and Y simultaneously: compatible slots](Compatible-slots)
 
-[Items startup efforts](Items-startup-efforts)
+[Be fair with respect to the past: items startup efforts](Items-startup-efforts)
