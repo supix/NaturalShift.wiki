@@ -71,4 +71,4 @@ Finally, we can note that shifts are represented just through their indexes. The
 
 As said before, this solution is unrealistic: employees never rest. Furthermore, even after having covered an overnight shift, an employee keeps on working the day after, whereas she should rest. For example, the first employee covers the slot 10 (overnight) in the 9-th day, and the slot 3 (morning) in the 10-th day; so she would work without any break.
 
-In the [next examples](Rest-after-an-overnight-shift%3A-slot-lengths) we will add complexity to solve these issues.
+In the [next examples](Slot-lengths) we will add complexity to solve these issues.
