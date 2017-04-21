@@ -2,7 +2,7 @@
 
 [Rest after an overnight shift: slot lengths](Slot-lengths)
 
-[Employees must rest: MaxConsecutiveWorkingDays](Employees-must-rest%3A-MaxConsecutiveWorkingDays)
+[Employees must rest: MaxConsecutiveWorkingDays](Max-consecutive-working-days)
 
 [Less items needed for certain days: slot closures](Slot-closures)
 
