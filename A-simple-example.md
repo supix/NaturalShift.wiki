@@ -1,6 +1,6 @@
 This page describes a typical 24x7 workshift where a day is divided into three 8-hour shifts, to cover the 24 hours: morning shift from 7am to 3pm, afternoon shift from 3pm to 11pm, and overnight shift from 11pm to 7am. Let's suppose that each day there are 5 morning shifts, 5 afternoon shifts, 4 overnight shifts. Thus, there is a total of 14 shifts to be arranged each day. The scheme is 30 days long. This setting is shown in the picture.
 
-HERE THE SCHEME
+![Sample shift scheme](https://github.com/supix/NaturalShift/blob/master/docs/images/554Workshift.png)
 
 In this first example 14 employees concur to fill the scheme: exactly as many employees as the shifts. Employees never rest. This is quite unrealistic, but we will add complexity later on.
 
@@ -63,7 +63,7 @@ Evaluated solutions: 93400
 
 Each row (say r) in the printed solution refers to an employee. Each column (say c) refers to a day. The value in the intersection (r, c) is a number representing the shift performed by the r-th employee in the c-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. For example, the first employee performs the shift with index 1 on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name (which is done outside of the library), we have the following workshift matrix.
 
-HERE THE MATRIX
+![Sample computed scheme](https://github.com/supix/NaturalShift/blob/master/docs/images/SampleScheme.png)
 
 It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully filled: there are no empty shifts. Such a solution is better evaluated than other computed solutions having some sort of polarization on shifts.
 
