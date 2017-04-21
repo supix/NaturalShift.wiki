@@ -63,7 +63,7 @@ Evaluated solutions: 93400
 
 Each row (say r) in the printed solution refers to an employee. Each column (say c) refers to a day. The value in the intersection (r, c) is a number representing the shift performed by the r-th employee in the c-th day. Shifts are numbered from 0 to 14. Numbers from 0 to 4 are the 5 mornings. Numbers from 5 to 9 are the 5 afternoons. Numbers from 10 to 13 are the 4 nights. For example, the first employee performs the shift with index 1 on the first day, which corresponds to one of the five mornings. Translating numbers in the shift name (which is done outside of the library), we have the following workshift matrix.
 
-![Sample computed scheme](https://github.com/supix/NaturalShift/blob/master/docs/images/SampleScheme.png)
+![Sample computed scheme](https://github.com/supix/NaturalShift/blob/devel/docs/images/SampleSimpleWorkshift.png)
 
 It's worth noting that the scheme is quite fair: each employee has a balanced shift load and shifts are fairly distributed among all employees. Moreover, the scheme is fully filled: there are no empty shifts. Such a solution is better evaluated than other computed solutions having some sort of polarization on shifts.
 
