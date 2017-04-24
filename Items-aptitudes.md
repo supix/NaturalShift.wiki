@@ -35,4 +35,17 @@ Evaluated solutions: 289000
 
 As you can see, the first shifter is highly polarized towards the night shifts, although night is not mandatory for her. In this case the algoritm tries to assign night shift while not compromising overall workshift score.
 
-Note: in case you want to strictly enforce a shift for one or more items, you have to resort to [slot closures](Slot-closures).
+_Note: in case you want to strictly enforce a shift for one or more items, you have to resort to [slot closures](Slot-closures)._
+
+In the same way, if you want to discourage the algoritm to assign a shift to a shifter you can assign her an aptitude between 0 and 1 (e.g. 0,2).
+
+Aptitude can be easily assigned to a shift range, shifter range and day range as in the following example.
+
+```
+  ...
+  .AssigningAptitude(0.2f)
+    .ToItems().From(0).To(4)
+    .ForSlots().From(10).To(13)
+    .InDays().From(3).To(5)
+  ...
+```
