@@ -34,3 +34,5 @@ Evaluated solutions: 289000
 ```
 
 As you can see, the first shifter is highly polarized towards the night shifts, although night is not mandatory for her. In this case the algoritm tries to assign night shift while not compromising overall workshift score.
+
+Note: in case you want to strictly enforce a shift for one or more items, you have to resort to [slot closures](Slot-closures).
