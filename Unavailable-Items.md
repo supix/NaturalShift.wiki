@@ -14,7 +14,7 @@ var problem = ProblemBuilder.Configure()
   .AssigningLength(2).ToSlots().From(10).To(13)
   .Making.Item(0)
     .UnavailableForAllSlots()
-    .InDays().From(5).To(8)
+    .InDays().From(0).To(4)
   .Build();
 ```
 A solution is the following.
