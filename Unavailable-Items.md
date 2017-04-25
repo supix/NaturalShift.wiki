@@ -6,12 +6,7 @@ If the first employee is unavailable in days from 0 to 4 (i.e. the first 5 days 
 
 ```C#
 var problem = ProblemBuilder.Configure()
-  .WithDays(30)
-  .WithSlots(14)
-  .WithItems(18)
-  .WithMaxConsecutiveWorkingDaysEqualTo(5)
-  .RestAfterMaxWorkingDaysReached(2)
-  .AssigningLength(2).ToSlots().From(10).To(13)
+  ...
   .Making.Item(0)
     .UnavailableForAllSlots()
     .InDays().From(0).To(4)
