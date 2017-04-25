@@ -33,11 +33,11 @@ Evaluated solutions: 289000
   -,  0,  7, 11,  -, 12,  -,  8,  0,  4,  5, 10,  -,  -,  6,  7, 12,  -,  9,  1,  1,  2,  2,  -,  -,  0,  3,  1,  6,  0
 ```
 
-As you can see, the first shifter is highly polarized towards the night shifts, although night is not mandatory for her. In this case the algoritm tries to assign night shift while not compromising overall workshift score.
+As you can see, the first shifter is highly polarized towards the night shifts, although night is not mandatory for her. In this case the engine tries to assign night shift while not compromising overall workshift score.
 
 _Note: in case you want to strictly enforce a shift for one or more items, you have to resort to [slot closures](Slot-closures)._
 
-In the same way, if you want to discourage the algoritm to assign a shift to a shifter you can assign her an aptitude between 0 and 1 (e.g. 0,2).
+In the same way, if you want to discourage the engine to assign a shift to a shifter you can assign her an aptitude between 0 and 1 (e.g. 0,2).
 
 Aptitude can be easily assigned to a shift range, shifter range and day range as in the following example.
 
