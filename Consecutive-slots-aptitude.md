@@ -5,9 +5,9 @@ This aspect is addressed through `ConsecutiveSlot` configuration, as shown below
 ```
 var problem = ProblemBuilder.Configure()
   ...
-  .Multiplying.AptitudeBy(0.05F)
-    .WhenSlots().From(5).To(9)
-    .IsFollowedBySlots().From(0).To(4)
+  .Multiplying.AptitudeBy(0.05F) // discouraging aptitude (lower than 1)
+    .WhenSlots().From(5).To(9) // afternoon shifts
+    .IsFollowedBySlots().From(0).To(4) // morning shifts
   ...
 ```
 In this case, morning slots (0-4) have low probability (i.e. aptitude) to be chosen by the engine right after an afternoon slot (5-9). Let's see a sample result.
@@ -44,9 +44,9 @@ Let's see a second example, using the following configuration.
 ```
 var problem = ProblemBuilder.Configure()
   ...
-  .Multiplying.AptitudeBy(2.5F)
-    .WhenSlots().From(0).To(4)
-    .IsFollowedBySlots().From(5).To(9)
+  .Multiplying.AptitudeBy(2.5F) // encourging aptitude (higher than one)
+    .WhenSlots().From(0).To(4) // morning shifts
+    .IsFollowedBySlots().From(5).To(9) // afternoon shifts
   ...
 ```
 
