@@ -35,6 +35,6 @@ Evaluated solutions: 142100
  -, 12,  -,  *8*,  *7*, 12,  -,  4,  3,  1, 13,  -,  0,  0, 10,  -, 11,  -,  0,  1,  *5*, 13,  -,  2,  *9*,  *7*, 10,  -,  4, 11
 ```
 
-In the above scheme, afternoon shifts (5-9) have been highlighted through asterisks. As you can see, the requirement is actually always respected, though this is not guaranteed being the aptitude very low (0.05) but not null.
+In the above scheme, afternoon shifts (5-9) have been highlighted through asterisks. As you can see, the requirement is actually always respected. Though, this is not guaranteed, being the aptitude, albeit very low (0.05), not null.
 
 In case you want to **strictly** enforce this requirement, it is possible to set aptitude to zero. Anyway this would compromise the workshift global coverage leaving slots empty when the engine is not able to always meet the requirement.
