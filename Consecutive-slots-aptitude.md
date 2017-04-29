@@ -1,4 +1,4 @@
-Often, consecutivity of slots is important. For instance, if a shifter shifts in a day until evening, the following day the same shifter should not start her shift on early morning. Similarly, an afternoon shift is better after having done a morning shift the day before.
+Often, consecutivity of slots is important. For instance, if a shifter shifts in a day until evening, the following day the same shifter would be sad starting her shift on early morning. Similarly, an afternoon shift is better after having done a morning shift the day before.
 
 This aspect is addressed through `ConsecutiveSlot` configuration, as shown below.
 
