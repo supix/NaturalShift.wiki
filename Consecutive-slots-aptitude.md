@@ -79,4 +79,4 @@ Evaluated solutions: 162500
  9,  2,  5,  9, 12,  -,  -,  8,  4,  0, 11,  -,  9,  5,  0, 13,  -, 10,  -, 10,  -,  4,  9, 10,  -, 11,  -,  3,  8,  3
 ```
 
-In this solution, afternoons (5-9) follow mornings (0-4) 80 times. Mornings (0-4) follow mornings (0-4) 24 times. Nights follow mornings 25 times. It's clear how the engine is polarized towards the *morning before afternoon* rule.
+In this solution, afternoons (5-9) follow mornings (0-4) 80 times. Mornings (0-4) follow mornings (0-4) 24 times. Nights (10-13) follow mornings (0-4) 25 times. It's clear how the engine is polarized towards the *'morning before afternoon'* rule.
