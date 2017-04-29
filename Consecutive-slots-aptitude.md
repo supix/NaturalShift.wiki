@@ -2,6 +2,8 @@ Often, consecutivity of slots is important. For instance, if a shifter shifts in
 
 This aspect is addressed through `ConsecutiveSlot` configuration, as shown below.
 
+## Discouraging a shift after another
+
 ```
 var problem = ProblemBuilder.Configure()
   ...
@@ -38,6 +40,8 @@ Evaluated solutions: 142100
 In the above scheme, afternoon shifts (5-9) have been highlighted through asterisks. As you can see, the requirement is actually always respected. Though, this is not guaranteed, being the aptitude, albeit very low (0.05), not null.
 
 In case you want to **strictly** enforce this requirement, it is possible to set aptitude to zero. Anyway this would compromise the workshift global coverage leaving slots empty when the engine is not able to always meet the requirement.
+
+## Encouraging a slot after another
 
 Let's see a second example, using the following configuration.
 
