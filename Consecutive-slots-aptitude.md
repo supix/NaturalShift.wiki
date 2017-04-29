@@ -41,7 +41,7 @@ In the above scheme, afternoon shifts (5-9) have been highlighted through asteri
 
 In case you want to **strictly** enforce this requirement, it is possible to set aptitude to zero. Anyway this would compromise the workshift global coverage leaving slots empty when the engine is not able to always meet the requirement.
 
-## Encouraging a slot after another
+## Encouraging a shift after another
 
 Let's see a second example, using the following configuration.
 
