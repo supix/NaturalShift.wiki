@@ -80,3 +80,5 @@ Evaluated solutions: 162500
 ```
 
 In this solution, afternoons (5-9) follow mornings (0-4) 80 times. Mornings (0-4) follow mornings (0-4) 24 times. Nights (10-13) follow mornings (0-4) 25 times. It's clear how the engine is polarized towards the *'morning before afternoon'* rule.
+
+Note. There is a bug (described in #6) that throws an exception when configured consecutive slot aptitude is low enough: so, please don't use aptitudes greater then 2.
