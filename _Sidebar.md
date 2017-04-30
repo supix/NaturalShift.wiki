@@ -23,3 +23,7 @@ Index
 [How to cover shift X and Y simultaneously: compatible slots](Compatible-slots)
 
 [Be fair with respect to the past: items startup efforts](Items-startup-efforts)
+
+More resources
+
+[How to enable debug logging](Logging-for-debug-purposes)
