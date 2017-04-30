@@ -1,3 +1,5 @@
+Index
+
 [A Simple example](A-simple-example)
 
 [Rest after an overnight shift: slot lengths](Slot-lengths)
