@@ -6,7 +6,7 @@ In this first example 14 employees concur to fill the scheme: exactly as many em
 
 The described problem can be fluently configured as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   .WithDays(30)
   .WithSlots(14)
@@ -17,7 +17,7 @@ As you can see, each of the shifts is called _slot_ and employees are called _it
 
 Once the problem is configured, a solving environment has to be set up. The solving environment mainly configures the genetic algorithm properties and the computation duration. The following configuration is quite general and can be used almost always. You have not to know anything about genetic algorithms to use this library.
 
-```C#
+```cs
 var solvingEnvironment = SolvingEnvironmentBuilder.Configure()
   .ForProblem(problem)
   .WithPopulationSize(100)
@@ -30,13 +30,13 @@ This code configures a computation lasting 60 seconds. The best solution found w
 
 Finally, the following line of code starts computation.
 
-```C#
+```cs
 var solution = solvingEnvironment.Solve();
 ```
 
 The returned solution can be printed on console with
 
-```C#
+```cs
 Console.WriteLine(solution);
 ```
 
