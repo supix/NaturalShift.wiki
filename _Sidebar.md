@@ -1,6 +1,6 @@
-Index
+# Index
 
-[A Simple example](A-simple-example)
+## [A Simple example](A-simple-example)
 
 [Rest after an overnight shift: slot lengths](Slot-lengths)
 
@@ -24,6 +24,6 @@ Index
 
 [Be fair with respect to the past: items startup efforts](Items-startup-efforts)
 
-More resources
+# More resources
 
 [How to enable debug logging](Logging-for-debug-purposes)
