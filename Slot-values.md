@@ -1,6 +1,6 @@
 Slots have a default value equal to 1. This means that, by default, all slots give the same contribution to the overall score when they happen to be busy. Anyway, in the real world, not all slots have the same importance.
 
-For example, in the sample workshift we have 5 mornings, 5 afternoons and 4 nights. Most likely, it is not a big issue should a morning remain empty. Conversely, it is a bigger problem if one of the 4 nights remains empty. Night are just 4 but it is important that they are all filled.
+For example, in the sample workshift we have 5 mornings, 5 afternoons and 4 nights. Most likely, it is not a big issue should one of the five mornings remain empty. Conversely, it is a bigger problem if one of the four nights remains empty: nights are just four, and it is important that they are all filled.
 
 In this case `SlotValue` is the right guy. Let's see the following example.
 
@@ -36,4 +36,4 @@ Evaluated solutions: 321200
 10,  -,  0,  -,  6,  9, 13,  1, 12,  -,  -,  4,  5,  4, 10,  7,  -,  -, 11, 12,  2,  8, 13,  -,  -,  3,  9,  1,  5,  3
 ```
 
-All the days, no one of the 4 night slots (10-13) remains empty, at the expense of other shifts which are worse filled.
+All the days, no one of the four night slots (10-13) remains empty, at the expense of other shifts which are worse filled.
