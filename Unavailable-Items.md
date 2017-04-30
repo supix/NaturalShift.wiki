@@ -4,7 +4,7 @@ While computing a workshift scheme, you have to take into account employee unava
 
 If the first employee is unavailable in days from 0 to 4 (i.e. the first 5 days of the scheme) you can set the problem as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Making.Item(0)
@@ -42,7 +42,7 @@ As you can see, in the first five days the first employee does not work: her shi
 
 Sometimes an employee cannot do only certain shifts, e.g. a shift she is unable for or the overnight shift. Considering that the overnight shifts are those whose index ranges from 10 to 13, the problem can be configured as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   .WithDays(30)
   .WithSlots(14)
@@ -83,7 +83,7 @@ As you can see, the first employee never covers a slot numbered from 10 to 13.
 
 You can mix item unavailabilities configuration rules in many different ways. For example in a very complex case you can even write something as:
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Making.Items().From(5).To(7)
@@ -96,7 +96,7 @@ var problem = ProblemBuilder.Configure()
 
 Item unavailabilities configuration rules can be composed through method chaining. For example, if the first employee never can do night shifts and second employee must do nights from 5-th to 9-th day, you can configure the problem as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Making.Item(0)
@@ -138,7 +138,7 @@ The first employee covers just slots from 0 to 9; the second employee covers jus
 ## Item unavailability affects preceeding days
 Let's consider one more case. Items from 0 to 4 are unavailable for overnight shifts in days from 3 to 6.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   .WithDays(30)
   .WithSlots(14)
