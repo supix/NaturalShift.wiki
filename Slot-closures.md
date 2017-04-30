@@ -4,7 +4,7 @@ Slot closure configuration rule allows to close one or more slots in one or more
 
 During the timeline of a workshift you can decide to close the shifts altogether, for example in case of a public holiday. This constraint can be expressed as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Closing.AllSlots().InDay(4)
@@ -40,7 +40,7 @@ In some cases, demand for shift coverage changes during the week. For example, y
 
 Closing rules can be chained together. Then, the problem is configured as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Closing.Slots().From(8).To(9)
