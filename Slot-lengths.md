@@ -2,7 +2,7 @@ In the real world, employees don't work every day, as the [simple example](A-sim
 
 Then, the problem is so configured.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   .WithDays(30)
   .WithSlots(14)
