@@ -1,6 +1,6 @@
 In the real world, employees don't work every day, as the previous examples would suggest. In the following example employees do not work continuously, but we force a rest after reaching a maximum number of consecutive working days. For example we can force 2 mandatory rest days after reaching 5 consecutive working days. In this case we cannot aspire to cover the scheme using as many employees as the shifts: we need more employees. More precisely, introducing the above rest contraint, employee efficiency reduces from 1 to 5/7=0,714 (5 working days over 7 total days). Therefore, we need at least (14 / 5 * 7) = 19,6 (then 20) employees to give the algorithm a chance to perfectly fill the scheme. In this example we will use just 18 employees, thus tolerating the presence of empty slots. The problem is configured as follows.
 
-```C#
+```cs
 var problem = ProblemBuilder.Configure()
   .WithDays(30)
   .WithSlots(14)
