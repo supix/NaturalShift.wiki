@@ -2,7 +2,7 @@ By default, all shifters have the same aptitude to perform every shift. And, by 
 
 For example, let's suppose that the first shifter has a good aptitude at performing night shift. So we would like to encourage computation to _preferably_ reserve night shift for her. This is the configuration.
 
-```
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .AssigningAptitude(5).ToItem(0).ForSlots().From(10).To(13).Always()
@@ -41,7 +41,8 @@ In the same way, if you want to discourage the engine to assign a shift to a shi
 
 Aptitude can be easily assigned to a shift range, shifter range and day range as in the following example.
 
-```
+```cs
+var problem = ProblemBuilder.Configure()
   ...
   .AssigningAptitude(0.2f)
     .ToItems().From(0).To(4)
