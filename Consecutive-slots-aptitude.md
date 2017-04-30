@@ -4,7 +4,7 @@ This aspect is addressed through `ConsecutiveSlot` configuration, as shown below
 
 ## Discouraging a shift after another
 
-```
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Multiplying.AptitudeBy(0.05F) // discouraging aptitude (lower than 1)
@@ -45,7 +45,7 @@ In case you want to **strictly** enforce this requirement, it is possible to set
 
 Let's see a second example, using the following configuration.
 
-```
+```cs
 var problem = ProblemBuilder.Configure()
   ...
   .Multiplying.AptitudeBy(2.5F) // encourging aptitude (higher than one)
