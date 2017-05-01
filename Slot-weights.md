@@ -9,4 +9,4 @@ var problem = ProblemBuilder.Configure()
   ...
 ```
 
-In this case, night shifts are set with an higher weight than the others: more precisely, nights are almost twice challenging than mornings and afternoons.
+In this case, night shifts are set with a higher weight than the others: more precisely, nights are almost twice challenging than mornings and afternoons.
