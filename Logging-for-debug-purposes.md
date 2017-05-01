@@ -49,3 +49,5 @@ The following log trace has been captured by a computation using 4 threads and l
 240298 [13] DEBUG NaturalShift.SolvingEnvironment.SolutionBuilder (null) - Solution built in 0 ms
 240298 [13] DEBUG NaturalShift.SolvingEnvironment.ComputationTerminationManager (null) - Max computation time reached. Evolution terminated.
 ```
+
+The log gives information about convergence trend of the genetic algoritm towards the solution. For example, you can see how much time is needed, on average, in order to have a good solution, preventing the engine to work longer uselessly.
